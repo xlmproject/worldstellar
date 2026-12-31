@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>World (WORLD) — Stellar Token</title>
+<meta name="description" content="World (WORLD) is a token issued on the Stellar blockchain. Trade it on StellarTerm and explore the live rotating globe." />
+<link rel="icon" href="assets/logo.png" />
+<link rel="stylesheet" href="styles.css" />
+<script type="importmap">
+{ "imports": { "three": "./assets/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="bg"></canvas>
+
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="assets/logo.png" alt="World token logo" />
+      <div>
+        <b>WORLD</b>
+        <span>STELLAR TOKEN</span>
+      </div>
+    </div>
+    <div class="ticker">Issuer · Stellar Mainnet</div>
+  </header>
+
+  <section class="hero">
+    <div class="globe-stage">
+      <canvas id="globe"></canvas>
+      <div class="logo-badge"><img src="assets/logo.png" alt="World logo" /></div>
+    </div>
+
+    <h1 class="title">WORLD</h1>
+    <div class="subtitle">A borderless token orbiting on the Stellar network</div>
+
+    <div class="cta-row">
+      <a class="btn" href="https://stellarterm.com/account/" target="_blank" rel="noopener">
+        ▶ Trade WORLD on StellarTerm
+        <small>Opens the StellarTerm trading page</small>
+      </a>
+      <div class="meta">
+        <a class="chip lnk" href="https://stellar.expert/explorer/public/account/GBK4R4DNEU44OXYMCWOBFKLEUYRQFBJS3XZGUEPIHESEHEGZU7C3SXLM" target="_blank" rel="noopener">View issuer on Stellar Expert</a>
+        <a class="chip lnk" href=".well-known/stellar.toml" target="_blank" rel="noopener">Read stellar.toml</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>Built for the Stellar community · Logo &amp; content © World Stellar</div>
+    <div class="note">
+      This token and its website will remain active on Cloudflare indefinitely. Hosted at
+      <b>https://worldstellar.pages.dev/</b> — the site and the <code>stellar.toml</code> metadata
+      will stay online and accessible for as long as Cloudflare Pages is available.
+    </div>
+  </footer>
+</div>
+
+<script type="module" src="assets/site.js"></script>
+</body>
+</html>

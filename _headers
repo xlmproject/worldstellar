@@ -1,0 +1,22 @@
+# Cloudflare Pages custom headers (this file is consumed by Pages, never served publicly)
+# Template note: keep this file at the deploy root of any site; rules below are safe defaults.
+
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Static assets can be cached for a day
+/assets/*
+  Cache-Control: public, max-age=86400
+
+# Stylesheet
+/styles.css
+  Cache-Control: public, max-age=3600
+
+# SEP-0001 token metadata must be readable by wallets and CORS-enabled clients
+/.well-known/*
+  Access-Control-Allow-Origin: *
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=300

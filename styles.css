@@ -1,0 +1,93 @@
+/* ============================================================
+   World (WORLD) — Stellar Token site stylesheet
+   ============================================================ */
+:root{
+  --gold:#f5c451;
+  --blue:#3aa0ff;
+  --deep:#05070f;
+  --glass:rgba(255,255,255,0.06);
+  --glass-border:rgba(255,255,255,0.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  color:#e9eefb;
+  background:
+    radial-gradient(1200px 700px at 50% -10%, #0d1b3a 0%, transparent 60%),
+    radial-gradient(900px 600px at 90% 110%, #16224a 0%, transparent 55%),
+    linear-gradient(180deg,#05070f 0%,#070b18 100%);
+  overflow-x:hidden;
+  min-height:100vh;
+  position:relative;
+}
+/* Animated crypto background */
+#bg{
+  position:fixed; inset:0; width:100%; height:100%;
+  z-index:0; pointer-events:none; opacity:0.9;
+}
+.wrap{position:relative; z-index:2; max-width:1100px; margin:0 auto; padding:28px 22px 60px;}
+
+/* Header */
+header{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:10px 18px; border:1px solid var(--glass-border);
+  background:var(--glass); backdrop-filter:blur(10px);
+  border-radius:16px;
+}
+.brand{display:flex; align-items:center; gap:12px;}
+.brand img{width:42px;height:42px;border-radius:50%;box-shadow:0 0 18px rgba(58,160,255,.55);}
+.brand b{font-size:20px; letter-spacing:2px;}
+.brand span{display:block; font-size:11px; color:#9fb2d8; letter-spacing:3px;}
+.ticker{
+  font-size:12px; color:#bfe0ff; border:1px solid var(--glass-border);
+  padding:6px 12px; border-radius:999px; background:rgba(58,160,255,.08);
+}
+
+/* Hero */
+.hero{position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; margin-top:34px;}
+.globe-stage{position:relative; width:min(560px,92vw); height:min(560px,92vw);}
+#globe{position:absolute; inset:0; width:100%; height:100%;}
+.logo-badge{
+  position:absolute; top:6%; right:8%;
+  width:96px; height:96px; border-radius:50%;
+  border:2px solid rgba(245,196,81,.5);
+  box-shadow:0 0 28px rgba(245,196,81,.45), inset 0 0 18px rgba(245,196,81,.25);
+  background:rgba(5,7,15,.35); backdrop-filter:blur(2px);
+  animation:floaty 6s ease-in-out infinite;
+}
+.logo-badge img{width:100%;height:100%;border-radius:50%;}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+h1.title{
+  margin-top:18px; font-size:clamp(40px,8vw,76px); font-weight:800; letter-spacing:6px;
+  background:linear-gradient(90deg,var(--gold),#fff 40%,var(--blue));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  text-shadow:0 0 40px rgba(58,160,255,.25);
+}
+.subtitle{margin-top:6px; color:#aebfe2; letter-spacing:2px; font-size:14px;}
+
+.cta-row{margin-top:44px; display:flex; flex-direction:column; align-items:center; gap:14px;}
+.btn{
+  display:inline-flex; align-items:center; gap:10px; cursor:pointer; text-decoration:none;
+  padding:16px 34px; border-radius:999px; font-size:17px; font-weight:700; letter-spacing:1px;
+  color:#04101f; border:none;
+  background:linear-gradient(90deg,var(--gold),#ffe29a);
+  box-shadow:0 10px 30px rgba(245,196,81,.35), 0 0 0 1px rgba(255,255,255,.25) inset;
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover{transform:translateY(-2px); box-shadow:0 16px 40px rgba(245,196,81,.5);}
+.btn:active{transform:translateY(0)}
+.btn small{display:block; font-weight:500; font-size:11px; opacity:.7; letter-spacing:0;}
+
+.meta{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:6px;}
+.chip{font-size:12px; color:#cfe0ff; border:1px solid var(--glass-border); background:rgba(255,255,255,.04); padding:7px 13px; border-radius:999px;}
+.chip b{color:#fff;}
+
+footer{margin-top:46px; text-align:center; color:#8aa0c8; font-size:12.5px; line-height:1.7;}
+footer .note{
+  margin:18px auto 0; max-width:680px; padding:14px 18px; border-radius:14px;
+  border:1px dashed rgba(245,196,81,.4); background:rgba(245,196,81,.05); color:#e8d7a6;
+}
+a.lnk{color:var(--blue); text-decoration:none;}
+a.lnk:hover{text-decoration:underline;}
