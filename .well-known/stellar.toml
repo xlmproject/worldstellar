@@ -1,14 +1,5 @@
-# stellar.toml — World (WORLD) token metadata file
-# Canonical SEP-0001 location: https://worldstellar.pages.dev/.well-known/stellar.toml
-# Stellar SEP-0001 specification:
-# https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0001.md
-#
-# This file acts as the token's public "ID card": wallets, explorers and
-# exchanges read it to verify the asset, display its logo, and link to its
-# home domain.
-
 NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
-VERSION="1.0.0"
+VERSION="2.0.0"
 
 [[CURRENCIES]]
 code="WORLD"
@@ -19,27 +10,11 @@ desc="World (WORLD) is a community token issued on the Stellar public network. I
 conditions="The issuing account is a single, non-revocable keypair. WORLD tokens are distributed through community initiatives. The token carries no guaranteed value and is not an investment product."
 image="https://worldstellar.pages.dev/assets/logo.png"
 fixed_number=1000000000
-max_number=1000000000
 is_asset_anchored=false
 anchor_asset_type="other"
-organization_website="https://worldstellar.pages.dev/"
-twitter=""
-github=""
-
-[[PRIMARIES]]
-network="public"
-type="central"
-url="https://worldstellar.pages.dev/.well-known/stellar.toml"
-
-[[VALIDATORS]]
-name="worldstellar"
-home_domain="worldstellar.pages.dev"
-public_key="GBK4R4DNEU44OXYMCWOBFKLEUYRQFBJS3XZGUEPIHESEHEGZU7C3SXLM"
 
 [DOCUMENTATION]
 ORG_NAME="World Stellar"
 ORG_URL="https://worldstellar.pages.dev/"
-ORG_LOGO="https://worldstellar.pages.dev/logo.png"
+ORG_LOGO="https://worldstellar.pages.dev/assets/logo.png"
 ORG_DESCRIPTION="Issuer and community website for the World (WORLD) Stellar token."
-ORG_PHYSICAL_ADDRESS=""
-ORG_OFFICIAL_EMAIL="hello@worldstellar.pages.dev"
